@@ -6,8 +6,10 @@
 
 * [LSM9DS0](https://www.adafruit.com/product/3387)
 * The main pins needed for this project are Vin, GND, SCL, and the SDA pin. This allows us to access all of the degrees of freedom.
+* * On the arduino, the Vin and GND pins go to the those labeled on the Arduino.
+* * The SCL pin goes into A5 and the SDA pin goes into A4
 * Along with this, comes the Adafruit library for easy usage of the chip. Although this was used for the midterm, I hope to create my own version for the final project.
-* The LEDs will be used to test out the functionality and the sensitivity of the chip.
+* You can check the functionality and the sensitivity of the gyro/accelorometer/magnetometer using three separate LEDs, one for each axis.
 
 ### Micro-servos
 
