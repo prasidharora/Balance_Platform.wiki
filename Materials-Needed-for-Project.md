@@ -26,3 +26,4 @@
 Currently, on the software side, there isn't much needed to function to create the self-balancing platform except for the Arduino IDE itself.
 
 * [Arduino IDE](https://www.arduino.cc/en/Main/Software)
+* **Make sure you add "Adafruit_LSM9DS0.h" and "Adafruit_Sensor.h" as libraries in your Arduino IDE**
