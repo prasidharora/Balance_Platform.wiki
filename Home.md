@@ -7,3 +7,4 @@ This wiki describes in moderate detail the ins and outs of my midterm project an
 3. [Materials Needed for the Project](https://github.com/prasidharora/Balance_Platform/wiki/3.-Materials-Needed-for-Project)
 4. [How it works](https://github.com/prasidharora/Balance_Platform/wiki/4.-How-it-Works)
 5. [Added Value](https://github.com/prasidharora/Balance_Platform/wiki/5.-Added-Value)
+6. [Works Cited](https://github.com/prasidharora/Balance_Platform/wiki/6.-Works-Cited)
